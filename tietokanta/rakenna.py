@@ -1,4 +1,4 @@
-"""Rakentaa Kysy datalta -tietokannan Online Retail II -aineistosta.
+"""Rakentaa myyntitietokannan Online Retail II -aineistosta.
 
 Käyttö: python tietokanta/rakenna.py data/online_retail_II.xlsx data/myynti.duckdb
 Lähde: Chen, D. (2012). Online Retail II. UCI. doi.org/10.24432/C5CG6D (CC BY 4.0)
