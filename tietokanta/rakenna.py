@@ -77,8 +77,15 @@ GROUP BY tuotekoodi;
 -- Asiakkaan maa: viimeisimmän laskun maa.
 CREATE TABLE asiakkaat AS
 SELECT asiakas_id, arg_max(maa, (myyntiaika, maa)) AS maa,
-       min(paiva) AS ensimmainen_paiva
+       min(paiva) FILTER (WHERE rivityyppi = 'myynti') AS ensimmainen_ostopaiva
 FROM rivit WHERE asiakas_id IS NOT NULL GROUP BY asiakas_id;
+
+-- Valmis näkymä: vain rivit, jotka lasketaan myyntiin. Peruutuksissa määrä ja summa ovat negatiivisia.
+CREATE VIEW myynti AS
+SELECT lasku_id, rivityyppi, tuotekoodi, nimi AS tuote, asiakas_id, myyntiaika, paiva, maa,
+       maara, yksikkohinta, summa
+FROM rivit LEFT JOIN tuotteet USING (tuotekoodi)
+WHERE rivityyppi IN ('myynti', 'peruutus');
 """
 
 
