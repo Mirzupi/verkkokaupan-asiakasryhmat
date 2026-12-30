@@ -33,6 +33,7 @@ Ryhmien määrää 2–8 verrattiin selkeyden (siluetti) ja pysyvyyden (satunnai
 
 ## Rajoitukset
 
+- Noin 14 % myynnistä on ilman asiakasnumeroa eikä ole mukana. Osuudet koskevat siis tunnistettujen asiakkaiden ostoja.
 - Ryhmien rajat eivät ole jyrkkiä: viiden ryhmän siluetti on 0,34.
 - Aineisto on vuosilta 2009–2011, ja monet asiakkaista ovat tukkureita. Tulokset eivät sellaisenaan päde kuluttajakauppaan.
 - Aineistosta ei näe, mistä asiakas tuli, mitä hän selaili tai miksi hän lopetti ostamisen.
